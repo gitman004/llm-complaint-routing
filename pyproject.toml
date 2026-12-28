@@ -1,0 +1,9 @@
+[project]
+name = "complaint-router"
+version = "0.1.0"
+description = "Routing consumer finance complaints with a LoRA fine-tuned small LLM"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

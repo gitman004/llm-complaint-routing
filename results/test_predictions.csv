@@ -1,0 +1,271 @@
+complaint_id,label,tfidf_logreg,zero_shot_raw,zero_shot,fine_tuned_raw,fine_tuned
+7990788,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+21100710,Debt collection,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+7702339,Credit reporting,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+6853013,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""PayPal""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7250642,Payday or personal loan,Mortgage,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7998508,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8681214,Payday or personal loan,Debt collection,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7460225,Credit or prepaid card,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6717628,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+6783663,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8595052,Payday or personal loan,Vehicle loan or lease,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7064252,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+14621953,Student loan,Student loan,"{""product"": ""Student Loan""}",,"{""product"": ""Student loan""}",Student loan
+6892156,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8472854,Mortgage,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+20566620,Payday or personal loan,Payday or personal loan,"{""product"": ""Solar loan""}",,"{""product"": ""Student loan""}",Student loan
+7671966,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7681485,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6687397,Debt collection,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8075496,Credit reporting,Payday or personal loan,"{""product"": ""Debt Collection""}",,"{""product"": ""Debt collection""}",Debt collection
+7341542,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7666276,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7494090,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7247047,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7882567,Payday or personal loan,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7724571,Checking or savings account,Credit or prepaid card,"{""product"": ""Debit card""}",,"{""product"": ""Debt collection""}",Debt collection
+6953913,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6979814,Payday or personal loan,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8077103,Debt collection,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7057910,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8041908,Debt collection,Debt collection,"{""product"": ""Debt Collection""}",,"{""product"": ""Debt collection""}",Debt collection
+7009178,Credit reporting,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+20569961,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7624642,Student loan,Student loan,"{""product"": ""Loan Repayment""}",,"{""product"": ""Student loan""}",Student loan
+7800079,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+6699254,Checking or savings account,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7196880,Money transfer or virtual currency,Credit or prepaid card,"{""product"": ""PayPal""}",,"{""product"": ""PayPal""}",
+7397549,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7027486,Debt collection,Debt collection,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Debt collection""}",Debt collection
+8063548,Debt collection,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7521327,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Investment Account""}",,"{""product"": ""Checking or savings account""}",Checking or savings account
+23204384,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6715904,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7763241,Checking or savings account,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7021424,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6686525,Student loan,Credit reporting,"{""product"": ""Credit Reporting""}",,"{""product"": ""Credit reporting""}",Credit reporting
+7511351,Debt collection,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Debt collection""}",Debt collection
+21674787,Payday or personal loan,Debt collection,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6985833,Debt collection,Debt collection,"{""product"": ""Debt collection""}",Debt collection,"{""product"": ""Debt collection""}",Debt collection
+8162226,Payday or personal loan,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8673813,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7669763,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+7620579,Student loan,Student loan,"{""product"": ""Saving a Valuable Education""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8047254,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8219445,Debt collection,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+7240062,Credit or prepaid card,Credit or prepaid card,"{""credit or prepaid card""}",,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7024546,Payday or personal loan,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+8632401,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7516934,Payday or personal loan,Payday or personal loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7523231,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7440427,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7387474,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+6975982,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6849407,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7055568,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+8271468,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+6784334,Vehicle loan or lease,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8294278,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8348849,Payday or personal loan,Payday or personal loan,"{""product"": ""Title Loan""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8416343,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+20705123,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8071026,Debt collection,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8126297,Payday or personal loan,Vehicle loan or lease,"{""product"": ""Title Loan""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7823107,Debt collection,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7143950,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7242121,Credit reporting,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+8111851,Credit or prepaid card,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8513234,Debt collection,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7516798,Payday or personal loan,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Mortgage""}",Mortgage
+22865906,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7073638,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+8721423,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7961708,Vehicle loan or lease,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7384492,Debt collection,Debt collection,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Debt collection""}",Debt collection
+8448035,Payday or personal loan,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8177987,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8027690,Money transfer or virtual currency,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7026687,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8665153,Payday or personal loan,Payday or personal loan,"{""product"": ""Personal Loan""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7912568,Debt collection,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Debt collection""}",Debt collection
+8140739,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8501602,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+21248739,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8573342,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8581130,Payday or personal loan,Payday or personal loan,"{""product"": ""Mariner Finance""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7093103,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+7498268,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+20474694,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8196443,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+8193668,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7849872,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7633506,Money transfer or virtual currency,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8202767,Debt collection,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8659382,Debt collection,Debt collection,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Debt collection""}",Debt collection
+8363627,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8275185,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8672315,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+6955898,Credit reporting,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Debt collection""}",Debt collection
+8393406,Debt collection,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+6861188,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7928848,Student loan,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+7770136,Payday or personal loan,Payday or personal loan,"{""product"": ""Payday or personal loan""}",Payday or personal loan,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7814539,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7058948,Mortgage,Mortgage,"{""product"": ""Homeowners Insurance""}",,"{""product"": ""Mortgage""}",Mortgage
+8479026,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7448792,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6740487,Credit or prepaid card,Money transfer or virtual currency,"{""product"": ""Paypal""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7878876,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+21572965,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8465666,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8471783,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7454894,Mortgage,Mortgage,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Mortgage""}",Mortgage
+7858803,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+6932654,Debt collection,Debt collection,"{""product"": ""Credit report""}",,"{""product"": ""Credit reporting""}",Credit reporting
+8680651,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7989888,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8119560,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8565908,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8057774,Credit or prepaid card,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6703520,Checking or savings account,Money transfer or virtual currency,Money transfer or virtual currency,,"{""product"": ""Checking or savings account""}",Checking or savings account
+8541878,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8353765,Credit or prepaid card,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8016049,Debt collection,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8223159,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8019937,Mortgage,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7533707,Credit or prepaid card,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7987385,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+6773446,Mortgage,Payday or personal loan,"{""product"": ""Loan""}",,"{""product"": ""Student loan""}",Student loan
+7849204,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6705943,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7658115,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8349435,Money transfer or virtual currency,Money transfer or virtual currency,"{""checking or savings account""}",,"{""product"": ""Checking or savings account""}",Checking or savings account
+7517404,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+7520806,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+21402038,Student loan,Student loan,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Student loan""}",Student loan
+8041302,Debt collection,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+21124494,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8244402,Payday or personal loan,Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8335676,Debt collection,Debt collection,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+21645541,Credit or prepaid card,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8301225,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6919773,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8208087,Student loan,Student loan,"{""product"": ""Saving Account""}",,"{""product"": ""Checking or savings account""}",Checking or savings account
+8589895,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8250206,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7055272,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7735090,Student loan,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7106170,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7353470,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7247739,Checking or savings account,Checking or savings account,"{""Checking or savings account""}",,"{""product"": ""Checking or savings account""}",Checking or savings account
+7798719,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account
+7325770,Credit or prepaid card,Money transfer or virtual currency,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7852638,Payday or personal loan,Payday or personal loan,"{""product"": ""Loan""}",,"{""product"": ""Student loan""}",Student loan
+6771832,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8532127,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7052881,Payday or personal loan,Credit or prepaid card,"{""product"": ""PayPal""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+23089588,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Debt collection""}",Debt collection,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8553591,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+6824776,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6973348,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""PayPal""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8168909,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Debt Collection""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8183665,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8608731,Credit reporting,Credit reporting,"{""credit reporting""}",,"{""product"": ""Credit reporting""}",Credit reporting
+7692832,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Student loan""}",Student loan
+7987509,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+7003190,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7760389,Payday or personal loan,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+6964111,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+8623211,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7749236,Money transfer or virtual currency,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6779603,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+21409387,Checking or savings account,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8184056,Student loan,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8200089,Student loan,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7040840,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7730040,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8514728,Vehicle loan or lease,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+6762573,Credit or prepaid card,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+7802861,Debt collection,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Debt collection""}",Debt collection
+7647771,Student loan,Student loan,"{""product"": ""Student Loan""}",,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+15698446,Student loan,Student loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Student loan""}",Student loan
+7989556,Mortgage,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8293038,Credit or prepaid card,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+8121096,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+8478701,Payday or personal loan,Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7844083,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+6726296,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8213959,Debt collection,Debt collection,"{""product"": ""Debt Collection""}",,"{""product"": ""Debt collection""}",Debt collection
+6739832,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7920230,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8143712,Checking or savings account,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8474139,Student loan,Student loan,"{""product"": ""Loan""}",,"{""product"": ""Student loan""}",Student loan
+7660996,Debt collection,Debt collection,"{""product"": ""Debt collection""}",Debt collection,"{""product"": ""Debt collection""}",Debt collection
+7472157,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6810061,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7488686,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+7078706,Payday or personal loan,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+23215713,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+21777923,Student loan,Student loan,"{""product"": ""Debt Collection""}",,"{""product"": ""Debt collection""}",Debt collection
+8075809,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7909147,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7801911,Payday or personal loan,Payday or personal loan,"{""product"": ""Loan""}",,"{""product"": ""Student loan""}",Student loan
+8492063,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Loan""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7958214,Debt collection,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8418708,Debt collection,Credit or prepaid card,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+6732780,Credit reporting,Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Credit reporting""}",Credit reporting
+7049480,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Debt Collection""}",,"{""product"": ""Debt collection""}",Debt collection
+7624554,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6729079,Credit reporting,Credit reporting,"{""product"": ""Late Payment""}",,"{""product"": ""Debt collection""}",Debt collection
+8198691,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7882227,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6760755,Credit or prepaid card,Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+23094816,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Vehicle loan""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8502674,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7178366,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8734115,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+8154531,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Student loan""}",Student loan
+7451661,Vehicle loan or lease,Debt collection,"{""credit reporting""}",,"{""product"": ""Credit reporting""}",Credit reporting
+6680387,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Paypal""}",,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+8341864,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7808296,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7912042,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7045710,Credit reporting,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+6859087,Credit or prepaid card,Credit or prepaid card,"{""credit card""}",,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8117419,Debt collection,Money transfer or virtual currency,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8094641,Credit or prepaid card,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+7794393,Student loan,Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7781368,Mortgage,Mortgage,"{""product"": ""Loan Assumption""}",,"{""product"": ""Mortgage""}",Mortgage
+8419326,Student loan,Debt collection,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+8259696,Payday or personal loan,Payday or personal loan,"{""product"": ""Loan""}",,"{""product"": ""Student loan""}",Student loan
+21175617,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8170268,Payday or personal loan,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Student loan""}",Student loan
+8448346,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Car Loan""}",,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7624590,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+6845002,Mortgage,Mortgage,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+7050339,Credit or prepaid card,Credit reporting,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Credit reporting""}",Credit reporting
+8120615,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7420305,Credit or prepaid card,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6860075,Credit reporting,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Debt collection""}",Debt collection
+8717132,Student loan,Payday or personal loan,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Student loan""}",Student loan
+7299895,Checking or savings account,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+8623778,Credit or prepaid card,Money transfer or virtual currency,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+6964769,Payday or personal loan,Checking or savings account,"{""product"": ""Personal Loan""}",,"{""product"": ""Student loan""}",Student loan
+8614579,Mortgage,Mortgage,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Mortgage""}",Mortgage
+7559184,Vehicle loan or lease,Payday or personal loan,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+8084410,Payday or personal loan,Payday or personal loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+8520422,Payday or personal loan,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card
+8410333,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""PayPal""}",,"{""product"": ""Payday or personal loan""}",Payday or personal loan
+7463214,Money transfer or virtual currency,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7907458,Mortgage,Payday or personal loan,"{""product"": ""Mortgage""}",Mortgage,"{""product"": ""Mortgage""}",Mortgage
+21613767,Debt collection,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7479476,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+7490715,Student loan,Student loan,"{""product"": ""Student loan""}",Student loan,"{""product"": ""Student loan""}",Student loan
+7431361,Money transfer or virtual currency,Money transfer or virtual currency,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency,"{""product"": ""Money transfer or virtual currency""}",Money transfer or virtual currency
+7840627,Vehicle loan or lease,Vehicle loan or lease,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7747311,Checking or savings account,Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account,"{""product"": ""Checking or savings account""}",Checking or savings account
+7839160,Payday or personal loan,Payday or personal loan,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Vehicle loan or lease""}",Vehicle loan or lease
+7145905,Credit reporting,Credit reporting,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
+8477139,Debt collection,Debt collection,"{""product"": ""Credit reporting""}",Credit reporting,"{""product"": ""Debt collection""}",Debt collection
+6721935,Debt collection,Debt collection,"{""product"": ""Credit or prepaid card""}",Credit or prepaid card,"{""product"": ""Credit reporting""}",Credit reporting
